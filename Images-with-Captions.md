@@ -6,10 +6,10 @@ Finally, to create a popover that displays the citation information about your i
 
 This code on the left creates the image and caption on the right:
 <div align="right">
-<figure align="left">
+<figure>
 <img src="https://raw.githubusercontent.com/msu-anthropology/daea-fs16/master/wiki/duck.jpg" height="200px" />
 <div></div>
-<figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009\. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
+<figcaption align="left"><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009\. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
 </figure>
 </div>
 > `<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">`
