@@ -5,8 +5,8 @@ To add captions to images, it is important to use the <figure> container. Figure
 Finally, to create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
 
 This code on the left creates the image and caption on the right:
-<figure align="right" height="50px">
-<img src="https://raw.githubusercontent.com/msu-anthropology/daea-fs16/master/wiki/duck.jpg" />
+<figure align="right">
+<img src="https://raw.githubusercontent.com/msu-anthropology/daea-fs16/master/wiki/duck.jpg" height="50px" />
 <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009\. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
 </figure>
 > `<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">`
