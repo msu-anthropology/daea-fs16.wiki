@@ -4,7 +4,7 @@
 
 To fork a repository (repo), make sure you are logged into GitHub and then navigate your browser to the repo's main page on GitHub's website. I will be using the Spring 2016 iteration of [_This is Indian Country_](https://github.com/msu-anthropology/indian-country-ss16) to demonstrate this.
 
-![fork button](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/fork.png){style="float: right; width:40%"}
+![fork button](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/fork.png){:style="float: right; width: 40%;"}
 
 Click on the "Fork" button near the top-right of the page.
 
