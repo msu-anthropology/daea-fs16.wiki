@@ -12,8 +12,6 @@ This code on the left creates the image and caption on the right:
 <div></div>
 <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009\. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
 </figure>
-</div>
-<div>
 > `<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">`
 > 
 > `<img src="images/duck.jpg" width="100%" />`
@@ -22,5 +20,3 @@ This code on the left creates the image and caption on the right:
 > 
 > `</figure>`
 </div>
-</div>
-
