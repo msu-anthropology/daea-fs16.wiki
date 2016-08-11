@@ -6,7 +6,7 @@ Finally, to create a popover that displays the citation information about your i
 
 This code on the left creates the image and caption on the right:
 
-![A duck](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/duck.jpg)
+![A duck](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/duck.jpg?width=250px)
 Image 1 - A duck
 
 > `<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">`
