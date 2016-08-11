@@ -9,12 +9,12 @@ This code on the left creates the image and caption on the right:
 ![A duck](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/duck.jpg?width=250px)
 Image 1 - A duck
 
-    `<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">`
+    <figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">
     
-    `<img src="images/duck.jpg" width="100%" />`
+    <img src="images/duck.jpg" width="100%" />
     
-    `<figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>`
+    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
     
-    `</figure>`
+    </figure>
 
 To see this code in action, go to this [example code page](https://msu-anthropology.github.io/daea-fs16/wiki/figure-code.html).
