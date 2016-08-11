@@ -8,7 +8,7 @@ However, instead of changing the "base fork" from msu-anthropology to your own a
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/turned-in.png)
 
-Click "Create pull request" and you should see a screen similar to this, where there is now "Merge pull request" button. If you have successfully reached this screen, then you have nothing more to do.
+Click "Create pull request" and you should see a screen similar to this, where there is no "Merge pull request" button. If you have successfully reached this screen, then you have nothing more to do.
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/comment.png)
 
