@@ -8,6 +8,7 @@ This code on the left creates the image and caption on the right:
 <div align="right">
 <figure>
 <img src="https://raw.githubusercontent.com/msu-anthropology/daea-fs16/master/wiki/duck.jpg" height="200px" />
+<div style="clear:both">
 <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009\. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
 </figure>
 </div>
