@@ -16,3 +16,5 @@ Image 1 - A duck
 > `<figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>`
 > 
 > `</figure>`
+
+To see this code in action, go to this [example code page](https://msu-anthropology.github.io/daea-fs16/wiki/figure-code.html).
