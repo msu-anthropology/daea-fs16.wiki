@@ -4,13 +4,13 @@
 
 To fork a repository (repo), make sure you are logged into GitHub and then navigate your browser to the repo's main page on GitHub's website. I will be using the Spring 2016 iteration of [_This is Indian Country_]((https://github.com/msu-anthropology/indian-country-ss16) to demonstrate this.
 
-![fork button]((https://msu-anthropology.github.io/daea-fs16/wiki/fork.png)
+![fork button]((https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/fork.png)
 
 Click on the "Fork" button near the top-right of the page.
 
 This should redirect you to a new page, which will be for your forked repo, even though it looks the same as the page from the original repo.
 
-![forked repository name](https://msu-anthropology.github.io/daea-fs16/wiki/repo-name.png)
+![forked repository name](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/repo-name.png)
 
 Note how the name of this repo is your username, followed by the repo name, with the original repo's username and repo name combination underneath it.
 
@@ -18,35 +18,35 @@ Note how the name of this repo is your username, followed by the repo name, with
 
 Cloning is the process of saving a local copy of your repo to your own computer, so that you can make changes outside of the internet. A clone is simply a local version of a repo, which means it must be synced periodically with your version on the web. To do this, you must first download and install the [GitHub Desktop program]((http://desktop.github.com) and make sure you have set up the program by logging into your account. This tutorial uses screenshots from the PC version of this application, but the majority of the steps should be the same for a Mac. The few steps that are drastically different will include screenshots for Mac.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/settings-btn.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/settings-btn.png)
 
 **FOR PC**: To confirm you have logged into your account, locate the settings area of the application. It is the button that looks like a gear.
 
 This will bring up a list of places to go to change various settings. Pick the one that says "Options..."
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/options.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/options.png)
 
 Here you find whether or not you are logged into your account. If you see your account, then great, if not, you'll see this view, with the option to "Add Account."
 
 Login to your account to complete the process.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/mac-preferences.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/mac-preferences.png)
 
 **FOR MAC**:To confirm you have logged into your account, click on "GitHub Desktop" in the Menu Bar at the top of the screen and choose "Preferences..." to open the Preferences window.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/mac-login.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/mac-login.png)
 
 Click on the "Accounts" tab, and confirm that you are signed into your account. If you are not, add your credentials and click "Sign In."
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/clone-btn.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/clone-btn.png)
 
 To clone, go back to the repo on GitHub in your internet browser and click on the button that looks like a computer monitor with an arrow pointing down into it. This image depicts the top-right of the repo page.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/approve-app.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/approve-app.png)
 
 This may open up a window that asks for permission to launch a program. Grant this permission.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/clone-location.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/clone-location.png)
 
 This will launch your GitHub desktop application and will ask you where you will like to save the repo. As I said in class, it is best to keep all your cloned repos in a single folder titled GitHub. You can see here that my GitHub folder is inside my Documents folder.
 
@@ -86,7 +86,7 @@ This code on the left creates the image and caption on the right:
 
 `</div>
 
-<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">![](https://msu-anthropology.github.io/daea-fs16/wiki/duck.jpg)
+<figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/duck.jpg)
 
 <figcaption>[Image 1]((#) - A duck</figcaption>
 
@@ -100,7 +100,7 @@ Note how the the caption contains a link, but clicking on that link doesn't lead
 
 To commit local changes to your cloned repo, save the files in the text editor and then go to the GitHub application.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/changes-tab.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/changes-tab.png)
 
 Make sure you have selected the correct repo on the left side of the window (you can see that I have several repos).
 
@@ -116,13 +116,13 @@ The changes have now been saved into your cloned repo locally, but they are not 
 
 When you are ready, you can send all of your local changes to the original repo on GitHub by doing what is called a sync.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/sync-btn.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/sync-btn.png)
 
 To sync your cloned repo to your original one, make sure you don't have any changes waiting to be committed. As you can see in this example, there are none listed.
 
 Click the "Sync" button in the top-right and wait for the progress bar to completely fill from left to right.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/change-branch-browser.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/change-branch-browser.png)
 
 After this, return to the repo in your internet browser (at [github.com]((http://github.com)). If you have left your branch settings alone this entire time, you should notice that the file you've been changing will have more recent change times, as highlighted here. If you don't notice this, first check to see if you are looking at the proper branch. Change the displayed branch by clicking on the dropdown list highlighted in this image.
 
@@ -132,33 +132,33 @@ After this, return to the repo in your internet browser (at [github.com]((http:/
 
 For this example we will make a pull request that brings the changes you've made on the master branch _from_ that branch _to_ the gh-pages branch. To begin, change the displayed branch to the gh-pages one. See the last image in the previous section if you are having trouble finding the location of the dropdown list for your repo's branches.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/pull-request-btn.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/pull-request-btn.png)
 
 Create a new Pull Request by clicking the Pull Request button.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/compare-repos.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-repos.png)
 
 The window that opens will look something like this one, with four dropdown menus: "base fork," "base," "head fork," and "compare." In this configuration, the system thinks you're asking to merge changes from one fork (yours) into another (in this case, the original). For this specific Pull Request, we are looking to make changes within our own forked repo, so it is important to change whichever fork (either the "base fork" or "head fork") from the original repo on the msu-anthropology account to one's own account.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/change-base-fork.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/change-base-fork.png)
 
 Your own account should be the second entry on the list, under msu-anthropology.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/compare-branches.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-branches.png)
 
 After choosing your own account on this list, the "base fork" and "head fork" options will disappear and all that will remain are "base" and "compare," where they are set to the same branch: gh-pages.
 
 Remember: "base" is the branch where your changes are going _into_ and "compare" is where the changes are _coming from_. So, for this specific tutorial, you should leave the "base" as "gh-pages" and change the "compare" to "master."
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/create-pull-request.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/create-pull-request.png)
 
 After making this selection, the browser window should hopefully update again, to give you the ability to name the Pull Request (although, it will probably have a name based on the commit you did before), write extra details, and then create it.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/complete-pull-request.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/complete-pull-request.png)
 
 If you have properly made sure you've only made changes to the one branch, the next window will indicate that your Pull Request can be merged automatically. Click "Merge pull request," and then "Confirm merge." After this, your Pull Request is complete and the changes you made should be on the other branch as well.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/conflicts.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/conflicts.png)
 
 However, if you have made changes to both branches, you may see a screen after creating the Pull Request that looks like this, where it says the changes cannot be merged automatically. In this case, please contact me or someone else in LEADR and we will help you resolve the issue.
 
@@ -170,17 +170,17 @@ That's it! If things have gone smoothly, you will have successfully made changes
 
 When you have completed your project, you will need to turn in your work. To do this, you'll need to create a Pull Request that sends your project from your own master branch to the main repo's master branch.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/compare-repos-master.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-repos-master.png)
 
 To do this, you will follow most of the same steps above, but will be looking at your master branch when you click the Pull Request button. You will again reach the point shown in this image.
 
 However, instead of changing the "base fork" from msu-anthropology to your own account, leave it alone. This means all the settings will be as shown: the "base fork" (where the changes are going _into_) is "msu-anthropology," the "base" is "master," the "head fork" is your account, and the "compare" should be "master" (or whichever of your branches contains your final version).
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/turned-in.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/turned-in.png)
 
 Click "Create pull request" and you should see a screen similar to this, where there is now "Merge pull request" button. If you have successfully reached this screen, then you have nothing more to do.
 
-![](https://msu-anthropology.github.io/daea-fs16/wiki/comment.png)
+![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/comment.png)
 
 **HOWEVER**, if you receive an email about a comment on your pull request, it means I have written something to you as a comment on your pull request. Please revisit your "turn-in" Pull Request and address the issues I have written there. This is an example of what a comment will look like.
 
