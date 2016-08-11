@@ -2,7 +2,7 @@ When you have completed your project, you will need to turn in your work. To do 
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-repos-master.png)
 
-To do this, you will follow most of the same steps above, but will be looking at your master branch when you click the Pull Request button. You will again reach the point shown in this image.
+To do this, you will follow most of the same steps from [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]], but will be looking at your master branch when you click the Pull Request button. You will again reach the point shown in this image.
 
 However, instead of changing the "base fork" from msu-anthropology to your own account, leave it alone. This means all the settings will be as shown: the "base fork" (where the changes are going _into_) is "msu-anthropology," the "base" is "master," the "head fork" is your account, and the "compare" should be "master" (or whichever of your branches contains your final version).
 
