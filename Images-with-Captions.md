@@ -11,7 +11,8 @@ Here is some example code for an image with a caption:
     <img src="images/duck.jpg" width="100%" />
     
     <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.
-    2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A duck</figcaption>
+    2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A 
+    duck</figcaption>
     
     </figure>
 
