@@ -1,4 +1,4 @@
-When you have completed your project, you will need to turn in your work. To do this, you'll need to create a Pull Request that sends your project from your own master branch to the main repo's master branch.1
+When you have completed your project, you will need to turn in your work. To do this, you'll need to create a Pull Request that sends your project from your own master branch to the main repo's master branch.
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-repos-master.png)
 
