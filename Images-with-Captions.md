@@ -6,13 +6,13 @@ Finally, to create a popover that displays the citation information about your i
 
 Here is some example code for an image with a caption:
 
-    <figure style="float: right; width: 40%; padding-right: 20px; padding-bottom: 5px;">
+    <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
     
-    <img src="images/duck.jpg" width="100%" />
+    <img src="images/gebel2.jpeg" width="100%" />
     
-    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="Cro0016.
-    2009. Mallard2.jpg, Wikimedia Commons, accessed 13 April 2016.">Image 1</a> - A 
-    duck</figcaption>
+    <figcaption><a href="#" rel="citation" data-toggle="popover" data-content="The Egypt 
+    Exploration Society. Gebel el Haridi, Quarry F entrance. Flickr, accessed 24 October 
+    2016.">Image 1</a> - "Gebel el Haridi, Quarry F Entrance"</figcaption>
     
     </figure>
 
