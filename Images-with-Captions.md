@@ -4,7 +4,17 @@ To add captions to images, it is important to use the <figure> container. Figure
 
 Finally, to create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
 
-Here is some example code for an image with a caption:
+Here is some example code for an image with a caption, *without* a popover:
+
+    <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
+    
+    <img src="images/gebel2.jpeg" width="100%" />
+    
+    <figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
+    
+    </figure>
+
+And here is a similar example, *with* a popover:
 
     <figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
     
@@ -16,4 +26,5 @@ Here is some example code for an image with a caption:
     
     </figure>
 
-To see this code in action, go to this [example code page](https://msu-anthropology.github.io/daea-fs16/wiki/figure-code.html).
+
+To see the full code in action, go to this [example code page](https://msu-anthropology.github.io/daea-fs16/wiki/figure-code.html).
