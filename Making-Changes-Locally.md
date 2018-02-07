@@ -1,6 +1,6 @@
 To make changes to your cloned repo before sending them to the original online, install a text editing program. As mentioned in class, I recommend either [Notepad++](https://notepad-plus-plus.org/download/) for PC or [TextWrangler](https://itunes.apple.com/us/app/textwrangler/id404010395?mt=12) for Mac.
 
-To open any single file (including the .html files we're editing for this project), first you'll need to open the local folder where they are saved. You can do this by either using Windows Explorer (or Finder on Mac) to navigate to the location where you know they are saved, or by right-clicking on the name of the repository in your GitHub program on your computer and choosing "Open in Explorer" (or "Open in Finder on Mac).
+To open any single file (including the .html files we're editing for this project), first you'll need to open the local folder where they are saved. You can do this by either using Windows Explorer (or Finder on Mac) to navigate to the location where you know they are saved, or by right-clicking on the name of the repository in your GitHub program on your computer and choosing "Open in Explorer" (or or control-click and choose "Open in Finder" on Mac).
 
 Then, in that location, simply right-click (or control-click for Mac) on the file and choose the text editor from this options list (at least, Notepad++ adds itself to this list). Or, choose "Open With" on this options list and then pick the text editor.
 
