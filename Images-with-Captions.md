@@ -5,8 +5,8 @@ To add captions to images, it is important to use the <figure> container. Figure
 Finally, to create a popover that displays the citation information about your image, use an <a> tag with the `href` attribute set to `"#"`, the `rel` attribute set to `"citation"`, the `data-toggle` attribute set to `"popover"`, and the `data-content` defined as the text of your citation.
 
 ````html
-<figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
-	<img src="images/gebel2.jpeg" width="100%" />
+<figure style="float: right; width: 35%; padding-left: 20px; padding-bottom: 5px;">
+	<img src="img/gebel2.jpeg" width="100%" />
 	<figcaption>Image 1 - "Gebel el Haridi, Quarry F Entrance"</figcaption>
 </figure>
 ````
@@ -14,8 +14,8 @@ Finally, to create a popover that displays the citation information about your i
 And here is a similar example, *with* a popover:
 
 ````html
-<figure style="float: right; width: 35%; padding-right: 20px; padding-bottom: 5px;">
-	<img src="images/gebel2.jpeg" width="100%" />
+<figure style="float: right; width: 35%; padding-left: 20px; padding-bottom: 5px;">
+	<img src="img/gebel2.jpeg" width="100%" />
 	<figcaption><a href="#" rel="citation" data-toggle="popover" data-content="The Egypt 
 	Exploration Society. Gebel el Haridi, Quarry F entrance. Flickr, accessed 24 October 
 	2016.">Image 1</a> - "Gebel el Haridi, Quarry F Entrance"</figcaption> 
